@@ -3,7 +3,7 @@ on:
   push:
   workflow_dispatch:
 env:
-  TABBY_VERSION: 1.0.239-custom.3
+  TABBY_VERSION: 1.0.239-custom.4
 jobs:
   Lint:
     runs-on: ubuntu-24.04
